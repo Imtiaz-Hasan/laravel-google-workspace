@@ -1,0 +1,43 @@
+{
+    "name": "yourvendor/laravel-google-workspace",
+    "description": "A Laravel bridge to Google Drive, Docs, and Sheets with OAuth connection storage.",
+    "keywords": ["laravel", "google", "oauth", "drive", "sheets", "docs"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.2|^8.3",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/http": "^11.0|^12.0",
+        "illuminate/database": "^11.0|^12.0",
+        "illuminate/contracts": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.18",
+        "orchestra/testbench": "^9.0|^10.0",
+        "phpunit/phpunit": "^10.5|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Conduit\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Conduit\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Conduit\\ConduitServiceProvider"
+            ],
+            "aliases": {
+                "Conduit": "Conduit\\Facades\\Conduit"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
